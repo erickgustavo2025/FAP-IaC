@@ -1,0 +1,9 @@
+# Arquivos que o Terraform cria. O estado pode guardar senha em texto aberto.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
